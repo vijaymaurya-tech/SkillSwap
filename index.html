@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillSwap - Peer Skill Exchange</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>SkillSwap</h2>
+
+        <nav>
+            <a href="#marketplace">Marketplace</a>
+            <a href="#wallet">Wallet</a>
+            <a href="#sessions">My Sessions</a>
+            <a href="#mentor">Mentor Desk</a>
+        </nav>
+
+        <select id="memberSelect">
+            <option value="1">Aarav</option>
+            <option value="2">Priya</option>
+            <option value="3">Rahul</option>
+            <option value="4">Ananya</option>
+        </select>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Teach Skills. Learn Skills.</h1>
+        <p>Exchange knowledge using time credits, not money.</p>
+        <a href="#marketplace" class="btn">Explore Skills</a>
+    </section>
+
+    <section id="marketplace">
+        <h2>Skill Marketplace</h2>
+        <p>Discover skills and learn from other students.</p>
+    
+        <div class="filters">
+            <input type="text" id="searchInput" placeholder="Search skill or mentor...">
+    
+            <select id="categoryFilter">
+                <option value="All">All Categories</option>
+                <option value="Programming">Programming</option>
+                <option value="Design">Design</option>
+                <option value="Language">Language</option>
+                <option value="Music">Music</option>
+                <option value="Academic">Academic</option>
+            </select>
+    
+            <select id="levelFilter">
+                <option value="All">All Levels</option>
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+    
+            <select id="sortFilter">
+                <option value="default">Sort By</option>
+                <option value="cost">Lowest Credit</option>
+                <option value="rating">Highest Rating</option>
+            </select>
+        </div>
+    
+        <div id="offersContainer" class="offers-container"></div>
+    </section>
+
+<section id="wallet">
+    <h2>Credit Wallet</h2>
+
+    <div class="wallet-card">
+        <p>Available Credits</p>
+        <h1 id="walletBalance">10</h1>
+        <p>Time Credits</p>
+    </div>
+
+    <h3>Transaction History</h3>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Type</th>
+                    <th>Amount</th>
+                    <th>Date</th>
+                    <th>Session</th>
+                </tr>
+            </thead>
+
+            <tbody id="transactionHistory">
+                <tr>
+                    <td colspan="4">No transactions yet.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section id="sessions" class="section">
+    <h2>My Sessions</h2>
+    <p class="section-subtitle">
+        View and manage your booked sessions.
+    </p>
+
+    <div id="sessionsContainer" class="sessions-container">
+        <!-- Booked sessions will appear here -->
+    </div>
+</section>
+
+
+    <!-- Mentor Desk -->
+    <section id="mentor" class="section">
+        <h2>Mentor Desk</h2>
+        <p class="section-subtitle">
+            Manage your offered sessions.
+        </p>
+
+        <div class="create-offer-form">
+            <h3>Create New Skill Offer</h3>
+
+            <input type="text" id="skillTitle"
+                placeholder="Enter Skill Title">
+
+            <select id="skillCategory">
+                <option value="Programming">Programming</option>
+                <option value="Design">Design</option>
+                <option value="Language">Language</option>
+                <option value="Music">Music</option>
+                <option value="Academic">Academic</option>
+            </select>
+
+            <select id="skillLevel">
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <select id="skillDuration">
+                <option value="30">30 Minutes</option>
+                <option value="60">60 Minutes</option>
+            </select>
+
+            <select id="skillCost">
+                <option value="1">1 Credit</option>
+                <option value="2">2 Credits</option>
+                <option value="3">3 Credits</option>
+                <option value="4">4 Credits</option>
+                <option value="5">5 Credits</option>
+            </select>
+
+            <button onclick="createOffer()">Create Offer</button>
+        </div>
+
+        <div id="mentorSessionsContainer">
+            <!-- Mentor sessions will appear here -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>SkillSwap</h3>
+        <p>Teach One Hour. Learn One Hour.</p>
+        <p>Roll Number: 2601070020</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
